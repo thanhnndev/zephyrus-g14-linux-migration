@@ -1,0 +1,28 @@
+{
+  "label": "movie_off",
+  "fs": 48000,
+  "level_db": -20.0,
+  "segments": [
+    {
+      "name": "both",
+      "start": 72000,
+      "len": 240000
+    },
+    {
+      "name": "left",
+      "start": 384000,
+      "len": 240000
+    },
+    {
+      "name": "right",
+      "start": 696000,
+      "len": 240000
+    }
+  ],
+  "f1": 20.0,
+  "f2": 20000.0,
+  "sweep_s": 5.0,
+  "output": "Speakers (Realtek(R) Audio)",
+  "loopback": "Speakers (Realtek(R) Audio) [Loopback]",
+  "time": "2026-12-11T20:46:29"
+}

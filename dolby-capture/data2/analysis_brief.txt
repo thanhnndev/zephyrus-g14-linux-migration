@@ -1,0 +1,361 @@
+
+=== custom_virt0_lev0 (latency 17576 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   -0.1    1.1    0.9    2.9    5.7    5.1
+     -50 dBFS:    0.0    1.2    1.0    3.9    5.0    5.1
+     -40 dBFS:    0.0    1.2    1.0    3.1    4.1    4.0
+     -30 dBFS:    0.1    1.3    1.0    1.9    3.5    3.0
+     -24 dBFS:    0.1    1.3    1.4    1.2    3.8    2.3
+     -18 dBFS:    0.1    1.3    1.3    0.7    5.3    2.6
+     -12 dBFS:    0.0    1.1    0.1    0.2    5.4    3.0
+      -6 dBFS:   -0.5   -0.2   -2.6   -1.5    3.5    4.5
+      -3 dBFS:   -1.2   -1.3   -3.9   -2.5    1.9    2.6
+      -1 dBFS:   -2.0   -2.3   -5.4   -3.4   -0.1    0.6
+  step_40_16: gain low +1.0 / high +1.0 dB, attack 0.09 s (-0.6 dB), release 0.00 s (+0.1 dB)
+  step_30_20: gain low +1.0 / high +1.0 dB, attack 0.00 s (+0.0 dB), release 0.00 s (-0.1 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: +0.2 +0.0 +1.2 +3.1 +4.8
+  Bed ducking while speech is present: -0.1 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.01, corr_-1.0→-1.00
+  Low tones: 35Hz -0.0dB H2 -102, 50Hz +0.1dB H2 -107, 70Hz +0.4dB H2 -111, 100Hz +1.0dB H2 -114, 150Hz +1.3dB H2 -99, 220Hz +0.5dB H2 -110
+
+=== custom_virt0_lev1 (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    6.8    8.9   11.3   16.9   23.5   24.3
+     -50 dBFS:    8.8   13.0   18.2   23.9   26.4   25.9
+     -40 dBFS:   10.2   14.4   19.1   22.9   24.3   21.7
+     -30 dBFS:   11.9   16.0   18.9   19.6   24.3   20.3
+     -24 dBFS:   15.0   15.9   15.2   16.4   21.4   18.1
+     -18 dBFS:   11.1   11.8   10.1   11.9   15.7   12.5
+     -12 dBFS:    6.5    6.8    4.2    5.8    9.7    7.7
+      -6 dBFS:    3.3    2.9   -0.8    1.2    4.1    3.5
+      -3 dBFS:    0.6    0.1   -3.8   -1.4    1.5    0.5
+      -1 dBFS:   -1.4   -1.9   -5.8   -3.4   -0.5   -1.4
+  step_40_16: gain low +3.3 / high +2.1 dB, attack 0.28 s (-1.8 dB), release 0.73 s (+3.4 dB)
+  step_30_20: gain low +4.2 / high +4.5 dB, attack 0.00 s (+0.4 dB), release 0.00 s (+0.1 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.2 -2.2 -1.5 +1.9 +3.7
+  Bed ducking while speech is present: -1.3 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.00, corr_-1.0→-1.00
+  Low tones: 35Hz +5.8dB H2 -101, 50Hz +6.6dB H2 -99, 70Hz +6.9dB H2 -112, 100Hz +6.9dB H2 -110, 150Hz +7.0dB H2 -90, 220Hz +5.7dB H2 -110
+
+=== custom_virt1_lev0 (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    6.0    7.4    7.7    6.8   10.2    8.9
+     -50 dBFS:    4.6    7.2    7.0    6.9    9.2    7.9
+     -40 dBFS:    2.3    4.6    4.5    5.6    6.1    5.8
+     -30 dBFS:    1.9    2.7    2.7    3.5    4.4    4.0
+     -24 dBFS:    1.6    2.5    2.3    2.5    4.6    3.4
+     -18 dBFS:    1.3    2.4    2.3    1.7    5.4    3.2
+     -12 dBFS:    1.1    2.0    0.8    0.7    5.4    3.6
+      -6 dBFS:    0.3    0.5   -2.2   -1.0    4.4    5.2
+      -3 dBFS:   -0.6   -0.8   -4.2   -2.1    2.0    2.7
+      -1 dBFS:   -1.4   -1.9   -5.8   -3.1   -0.1    0.6
+  step_40_16: gain low +6.0 / high +2.0 dB, attack 0.08 s (-1.0 dB), release 0.43 s (+4.3 dB)
+  step_30_20: gain low +3.1 / high +2.1 dB, attack 0.00 s (-0.3 dB), release 0.18 s (+0.9 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: +0.1 -0.1 +1.0 +3.0 +4.0
+  Bed ducking while speech is present: -1.1 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.34, corr_+0.0→-0.52, corr_-1.0→+0.99
+  Low tones: 35Hz +1.0dB H2 -102, 50Hz +1.1dB H2 -114, 70Hz +1.4dB H2 -114, 100Hz +1.9dB H2 -116, 150Hz +2.2dB H2 -103, 220Hz +1.3dB H2 -110
+
+=== custom_virt1_lev1 (latency 17096 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   12.5   15.2   18.4   20.3   28.7   27.5
+     -50 dBFS:   12.5   18.6   23.7   27.0   30.9   29.0
+     -40 dBFS:   12.5   17.5   22.3   25.7   25.8   23.7
+     -30 dBFS:   13.6   17.3   19.5   20.5   24.2   21.4
+     -24 dBFS:   16.0   16.6   15.6   16.8   21.0   18.5
+     -18 dBFS:   11.5   12.4   10.3   11.9   15.5   12.8
+     -12 dBFS:    7.0    7.0    4.4    5.9    9.7    7.6
+      -6 dBFS:    3.6    3.0   -0.8    1.4    5.1    3.6
+      -3 dBFS:    0.7   -0.0   -3.8   -1.5    2.2    1.2
+      -1 dBFS:   -1.4   -2.1   -5.8   -3.5    0.2   -0.8
+  step_40_16: gain low +7.8 / high +2.3 dB, attack 0.11 s (-0.9 dB), release 0.45 s (+6.5 dB)
+  step_30_20: gain low +6.0 / high +5.3 dB, attack 0.00 s (-0.2 dB), release 0.08 s (+1.9 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.6 -2.8 -2.4 +1.4 +2.5
+  Bed ducking while speech is present: -2.7 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.37, corr_+0.0→-0.53, corr_-1.0→+1.00
+  Low tones: 35Hz +6.3dB H2 -102, 50Hz +7.1dB H2 -97, 70Hz +7.5dB H2 -109, 100Hz +7.4dB H2 -113, 150Hz +7.4dB H2 -90, 220Hz +6.0dB H2 -109
+
+=== dynamic (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    6.6    8.1    7.7    6.4    9.4    7.6
+     -50 dBFS:    5.4    7.6    7.2    6.3    8.5    6.8
+     -40 dBFS:    3.4    5.0    4.4    4.5    5.1    4.0
+     -30 dBFS:    2.7    3.3    3.2    3.0    4.1    2.9
+     -24 dBFS:    2.4    3.2    3.0    2.5    4.1    2.6
+     -18 dBFS:    2.2    3.0    2.7    1.9    3.8    2.1
+     -12 dBFS:    2.0    2.4    1.0    1.2    3.9    2.3
+      -6 dBFS:    1.0    0.8   -2.1   -0.2    3.0    3.1
+      -3 dBFS:    0.0   -0.6   -4.1   -1.5    1.4    2.8
+      -1 dBFS:   -1.4   -1.9   -5.8   -3.1   -0.1    0.8
+  step_40_16: gain low +7.1 / high +1.9 dB, attack 0.00 s (-0.4 dB), release 0.44 s (+5.7 dB)
+  step_30_20: gain low +4.5 / high +2.8 dB, attack 0.00 s (-0.5 dB), release 0.33 s (+1.2 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.2 +0.2 +0.9 +1.3 +1.4
+  Bed ducking while speech is present: -1.3 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.40, corr_+0.0→-0.57, corr_-1.0→+0.99
+  Low tones: 35Hz +1.9dB H2 -96, 50Hz +1.8dB H2 -84, 70Hz +1.5dB H2 -105, 100Hz +1.9dB H2 -94, 150Hz +2.2dB H2 -97, 220Hz +2.4dB H2 -115
+
+=== game_balanced (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   15.0   16.5   16.4   16.9   18.9   19.3
+     -50 dBFS:   14.8   18.4   20.1   22.4   22.9   21.6
+     -40 dBFS:   14.8   18.1   21.9   23.9   19.4   17.6
+     -30 dBFS:   15.2   16.9   19.1   18.6   16.0   13.7
+     -24 dBFS:   16.0   15.7   14.8   15.9   14.8   13.4
+     -18 dBFS:   13.0   12.0   10.3   11.8   11.4    9.4
+     -12 dBFS:    8.7    7.6    5.0    6.8    6.5    4.5
+      -6 dBFS:    4.4    4.1    0.3    2.4    2.5    0.6
+      -3 dBFS:    1.4    1.1   -2.7   -0.6   -0.1   -1.8
+      -1 dBFS:   -0.5   -0.9   -4.7   -3.3   -3.7   -6.0
+  step_40_16: gain low +10.1 / high +4.6 dB, attack 0.06 s (-2.7 dB), release 0.53 s (+7.0 dB)
+  step_30_20: gain low +10.9 / high +8.6 dB, attack 0.05 s (-0.6 dB), release 0.00 s (+0.5 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.9 -2.9 -3.7 -2.3 -1.1
+  Bed ducking while speech is present: -4.2 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.50, corr_+0.0→-0.71, corr_-1.0→+0.99
+  Low tones: 35Hz +7.0dB H2 -98, 50Hz +7.7dB H2 -106, 70Hz +7.1dB H2 -110, 100Hz +7.0dB H2 -111, 150Hz +7.7dB H2 -96, 220Hz +7.7dB H2 -121
+
+=== game_detailed (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   14.6   15.8   15.4   16.4   19.5   20.6
+     -50 dBFS:   14.2   17.4   18.9   21.9   23.5   23.0
+     -40 dBFS:   13.8   16.9   20.5   23.4   20.0   19.0
+     -30 dBFS:   14.0   15.6   18.1   18.1   16.6   15.2
+     -24 dBFS:   14.8   14.5   14.0   15.5   15.4   14.9
+     -18 dBFS:   12.0   11.0    9.6   11.5   11.9   10.9
+     -12 dBFS:    7.8    6.7    4.5    6.5    7.0    6.0
+      -6 dBFS:    4.4    3.6    0.1    2.4    2.9    2.2
+      -3 dBFS:    1.4    1.1   -2.7   -0.6    0.6   -0.1
+      -1 dBFS:   -0.6   -0.9   -4.7   -2.6   -1.4   -1.8
+  step_40_16: gain low +9.4 / high +3.7 dB, attack 0.07 s (-2.5 dB), release 0.53 s (+6.4 dB)
+  step_30_20: gain low +10.1 / high +7.9 dB, attack 0.05 s (-0.6 dB), release 0.24 s (+0.6 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.4 -2.2 -3.1 -1.7 -0.9
+  Bed ducking while speech is present: -3.8 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.45, corr_+0.0→-0.65, corr_-1.0→+0.99
+  Low tones: 35Hz +6.3dB H2 -99, 50Hz +6.7dB H2 -100, 70Hz +6.0dB H2 -113, 100Hz +6.0dB H2 -112, 150Hz +6.8dB H2 -97, 220Hz +7.0dB H2 -122
+
+=== game_off (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   12.5   14.5   16.4   17.4   21.8   23.1
+     -50 dBFS:   12.2   16.2   20.2   23.1   25.9   25.2
+     -40 dBFS:   12.1   16.8   22.1   23.9   21.7   20.9
+     -30 dBFS:   13.0   16.3   19.1   18.2   18.1   17.1
+     -24 dBFS:   14.6   15.7   15.1   15.9   17.4   17.1
+     -18 dBFS:   11.5   12.1   10.5   11.7   13.7   13.1
+     -12 dBFS:    7.3    7.2    5.3    6.8    8.9    8.0
+      -6 dBFS:    4.5    4.0    0.4    2.4    4.2    4.1
+      -3 dBFS:    1.5    1.0   -2.6   -0.5    1.7    1.8
+      -1 dBFS:   -0.6   -1.1   -4.6   -2.7   -0.4   -0.2
+  step_40_16: gain low +8.6 / high +3.5 dB, attack 0.12 s (-1.9 dB), release 0.47 s (+5.2 dB)
+  step_30_20: gain low +7.2 / high +6.5 dB, attack 0.00 s (-0.2 dB), release 0.07 s (+1.6 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.8 -2.3 -2.9 -1.0 -0.7
+  Bed ducking while speech is present: -2.4 dB (broadband)
+  Output correlation: corr_+1.0→+0.98, corr_+0.5→-0.34, corr_+0.0→-0.53, corr_-1.0→+1.00
+  Low tones: 35Hz +6.5dB H2 -99, 50Hz +7.3dB H2 -99, 70Hz +7.7dB H2 -112, 100Hz +7.9dB H2 -116, 150Hz +8.3dB H2 -91, 220Hz +6.3dB H2 -121
+
+=== game_perf (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   12.5   14.5   16.5   17.5   22.0   23.4
+     -50 dBFS:   12.2   16.2   20.4   23.3   26.1   25.4
+     -40 dBFS:   12.0   16.8   22.1   24.2   21.9   21.0
+     -30 dBFS:   13.2   16.5   19.2   18.4   18.4   17.3
+     -24 dBFS:   14.1   15.5   15.0   15.9   17.4   17.1
+     -18 dBFS:   11.5   12.1   10.5   11.7   13.7   13.1
+     -12 dBFS:    7.5    7.8    5.3    6.7    8.8    8.1
+      -6 dBFS:    4.4    4.1    0.4    2.4    4.2    4.1
+      -3 dBFS:    1.4    1.1   -2.6   -0.5    1.7    1.7
+      -1 dBFS:   -0.6   -0.9   -4.7   -2.6   -0.3   -0.1
+  step_40_16: gain low +8.1 / high +3.4 dB, attack 0.76 s (-1.5 dB), release 0.70 s (+5.7 dB)
+  step_30_20: gain low +7.0 / high +6.3 dB, attack 0.00 s (-0.2 dB), release 0.19 s (+0.9 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.9 -2.3 -3.0 -1.0 -0.7
+  Bed ducking while speech is present: -2.4 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.34, corr_+0.0→-0.53, corr_-1.0→+0.99
+  Low tones: 35Hz +6.5dB H2 -100, 50Hz +7.0dB H2 -101, 70Hz +7.5dB H2 -109, 100Hz +7.7dB H2 -115, 150Hz +8.3dB H2 -90, 220Hz +6.2dB H2 -123
+
+=== game_warm (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   15.5   16.9   17.0   15.8   17.8   19.9
+     -50 dBFS:   15.3   19.1   20.8   21.0   21.9   22.3
+     -40 dBFS:   15.7   19.1   22.8   22.3   18.4   18.4
+     -30 dBFS:   15.9   17.8   19.6   17.1   14.7   14.5
+     -24 dBFS:   17.5   16.7   15.3   14.7   13.8   14.4
+     -18 dBFS:   13.8   12.8   10.7   10.8   10.5   10.5
+     -12 dBFS:    9.5    8.4    5.3    6.0    6.0    5.5
+      -6 dBFS:    4.4    4.1    0.3    1.4    1.6    1.7
+      -3 dBFS:    1.4    1.1   -2.7   -2.3   -2.7   -3.2
+      -1 dBFS:   -0.6   -0.9   -4.7   -4.6   -5.0   -5.5
+  step_40_16: gain low +11.4 / high +5.4 dB, attack 0.07 s (-2.8 dB), release 0.53 s (+7.2 dB)
+  step_30_20: gain low +11.7 / high +9.3 dB, attack 0.04 s (-0.5 dB), release 0.14 s (+0.5 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -2.1 -3.0 -3.7 -2.4 -1.1
+  Bed ducking while speech is present: -4.4 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.51, corr_+0.0→-0.72, corr_-1.0→+0.99
+  Low tones: 35Hz +7.5dB H2 -101, 50Hz +8.8dB H2 -99, 70Hz +8.1dB H2 -115, 100Hz +7.9dB H2 -109, 150Hz +8.4dB H2 -90, 220Hz +7.9dB H2 -105
+
+=== movie_balanced (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   15.5   18.2   22.3   24.0   26.5   24.1
+     -50 dBFS:   16.0   23.1   25.2   27.5   26.8   25.3
+     -40 dBFS:   16.5   19.7   22.8   25.9   23.4   22.1
+     -30 dBFS:   16.5   17.7   20.7   22.7   22.7   20.2
+     -24 dBFS:   18.8   17.9   17.0   18.8   18.8   15.4
+     -18 dBFS:   14.0   13.1   11.3   13.2   13.0    9.8
+     -12 dBFS:    8.8    7.7    5.2    7.0    6.7    3.7
+      -6 dBFS:    4.4    4.1    0.4    2.2    2.3   -1.4
+      -3 dBFS:    1.4    1.1   -2.7   -0.7   -0.5   -4.2
+      -1 dBFS:   -0.6   -0.9   -4.7   -2.9   -2.7   -6.1
+  step_40_16: gain low +11.0 / high +3.9 dB, attack 0.07 s (-3.1 dB), release 0.53 s (+9.8 dB)
+  step_30_20: gain low +10.9 / high +8.0 dB, attack 0.10 s (-0.8 dB), release 0.24 s (+0.9 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.9 -3.0 -3.6 -1.8 -0.8
+  Bed ducking while speech is present: -4.7 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.58, corr_+0.0→-0.73, corr_-1.0→+0.99
+  Low tones: 35Hz +7.3dB H2 -97, 50Hz +7.8dB H2 -98, 70Hz +7.3dB H2 -114, 100Hz +7.2dB H2 -115, 150Hz +7.7dB H2 -91, 220Hz +7.9dB H2 -104
+
+=== movie_detailed (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   15.0   17.5   21.2   23.5   27.1   25.5
+     -50 dBFS:   15.3   21.9   23.9   27.0   27.4   26.7
+     -40 dBFS:   15.4   18.4   21.5   25.4   24.0   23.5
+     -30 dBFS:   15.3   16.3   19.9   22.4   23.3   21.7
+     -24 dBFS:   17.7   16.8   16.4   18.5   19.3   16.9
+     -18 dBFS:   13.0   12.1   10.7   12.9   13.5   11.3
+     -12 dBFS:    7.9    6.8    4.7    6.7    7.2    5.2
+      -6 dBFS:    4.4    3.6    0.1    1.9    2.8    0.2
+      -3 dBFS:    1.4    0.9   -2.8   -0.9   -0.0   -2.6
+      -1 dBFS:   -0.6   -0.9   -4.7   -3.0   -2.1   -4.5
+  step_40_16: gain low +10.2 / high +3.0 dB, attack 0.28 s (-3.0 dB), release 0.53 s (+9.2 dB)
+  step_30_20: gain low +10.1 / high +7.2 dB, attack 0.10 s (-0.8 dB), release 0.27 s (+1.0 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.4 -2.3 -2.9 -1.3 -0.5
+  Bed ducking while speech is present: -4.4 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.53, corr_+0.0→-0.68, corr_-1.0→+0.99
+  Low tones: 35Hz +6.6dB H2 -98, 50Hz +6.8dB H2 -101, 70Hz +6.2dB H2 -113, 100Hz +6.2dB H2 -116, 150Hz +6.8dB H2 -98, 220Hz +7.3dB H2 -111
+
+=== movie_off (latency 17816 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   12.8   16.3   22.2   24.7   29.6   27.8
+     -50 dBFS:   12.6   20.0   25.6   28.4   29.9   29.1
+     -40 dBFS:   13.2   18.4   23.6   26.5   26.1   25.6
+     -30 dBFS:   14.4   17.7   21.1   22.7   25.2   23.8
+     -24 dBFS:   17.0   17.9   17.3   18.7   21.0   18.7
+     -18 dBFS:   12.5   13.3   11.6   13.0   15.1   13.1
+     -12 dBFS:    7.7    8.0    5.5    6.9    8.8    6.9
+      -6 dBFS:    4.4    4.1    0.4    1.9    4.0    1.8
+      -3 dBFS:    1.4    1.1   -2.6   -1.0    1.2   -1.1
+      -1 dBFS:   -0.6   -0.9   -4.6   -3.1   -0.9   -2.9
+  step_40_16: gain low +8.8 / high +2.1 dB, attack 1.54 s (-2.2 dB), release 0.48 s (+8.6 dB)
+  step_30_20: gain low +7.0 / high +5.5 dB, attack 0.00 s (-0.3 dB), release 0.34 s (+1.4 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -1.2 -2.5 -2.8 -0.2 -0.1
+  Bed ducking while speech is present: -3.0 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.43, corr_+0.0→-0.58, corr_-1.0→+0.98
+  Low tones: 35Hz +6.8dB H2 -100, 50Hz +7.1dB H2 -101, 70Hz +7.7dB H2 -113, 100Hz +7.9dB H2 -114, 150Hz +8.3dB H2 -100, 220Hz +6.5dB H2 -111
+
+=== movie_warm (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:   15.9   18.6   22.9   22.6   25.5   24.9
+     -50 dBFS:   16.5   24.0   26.0   26.2   25.9   26.3
+     -40 dBFS:   17.4   20.7   23.7   24.6   22.4   23.1
+     -30 dBFS:   17.3   18.7   21.2   21.5   21.7   21.2
+     -24 dBFS:   19.6   18.7   17.4   17.8   18.0   16.5
+     -18 dBFS:   14.7   13.9   11.6   12.3   12.2   10.9
+     -12 dBFS:    9.4    8.3    5.4    6.0    6.2    4.5
+      -6 dBFS:    4.4    4.1    0.3    1.1    1.4   -0.2
+      -3 dBFS:    1.4    1.1   -2.7   -2.0   -1.5   -3.1
+      -1 dBFS:   -0.6   -0.9   -4.7   -4.6   -3.8   -5.4
+  step_40_16: gain low +11.6 / high +4.5 dB, attack 0.07 s (-3.1 dB), release 0.53 s (+10.0 dB)
+  step_30_20: gain low +11.6 / high +8.7 dB, attack 0.05 s (-0.8 dB), release 0.24 s (+0.9 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -2.1 -3.1 -3.5 -2.0 -0.8
+  Bed ducking while speech is present: -4.8 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→-0.59, corr_+0.0→-0.74, corr_-1.0→+0.99
+  Low tones: 35Hz +7.7dB H2 -99, 50Hz +9.2dB H2 -97, 70Hz +8.5dB H2 -110, 100Hz +8.3dB H2 -113, 150Hz +8.8dB H2 -90, 220Hz +7.9dB H2 -105
+
+=== music_balanced (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    4.6    5.2    2.1    1.0    0.5   -2.1
+     -50 dBFS:    4.2    4.8    2.1    1.0    0.5   -2.2
+     -40 dBFS:    4.2    4.2    2.5    1.2    0.7   -2.4
+     -30 dBFS:    4.1    3.7    3.4    1.7    0.8   -2.3
+     -24 dBFS:    3.6    3.5    3.0    1.6    0.8   -2.3
+     -18 dBFS:    3.3    3.2    2.4    1.4    0.7   -2.4
+     -12 dBFS:    3.0    2.5    0.7    0.9    0.8   -2.5
+      -6 dBFS:    1.2    0.6   -4.0   -1.0   -0.1   -2.4
+      -3 dBFS:   -1.3   -2.0   -6.5   -2.3   -1.1   -2.5
+      -1 dBFS:   -3.0   -3.4   -8.1   -3.8   -1.9   -2.5
+  step_40_16: gain low +4.9 / high +3.4 dB, attack 0.04 s (-1.1 dB), release 0.08 s (+2.4 dB)
+  step_30_20: gain low +6.1 / high +4.6 dB, attack 0.00 s (-0.4 dB), release 0.05 s (-0.5 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.3 -0.1 -0.3 -0.1 +0.1
+  Bed ducking while speech is present: -2.3 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.00, corr_-1.0→-1.00
+  Low tones: 35Hz +2.9dB H2 -100, 50Hz +2.3dB H2 -108, 70Hz +1.3dB H2 -111, 100Hz +1.5dB H2 -115, 150Hz +1.7dB H2 -104, 220Hz +3.0dB H2 -115
+
+=== music_detailed (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    4.0    4.5    1.1    0.6    1.0   -0.8
+     -50 dBFS:    3.3    3.8    0.9    0.5    1.1   -0.9
+     -40 dBFS:    3.2    3.1    1.3    0.7    1.3   -1.0
+     -30 dBFS:    2.9    2.5    2.0    1.2    1.4   -0.9
+     -24 dBFS:    2.4    2.1    1.7    1.0    1.4   -0.8
+     -18 dBFS:    2.1    1.9    1.2    0.9    1.3   -0.9
+     -12 dBFS:    1.9    1.3   -0.1    0.5    1.4   -1.0
+      -6 dBFS:    0.8   -0.4   -4.2   -1.2    0.3   -0.9
+      -3 dBFS:   -1.5   -2.0   -6.7   -2.5   -0.7   -1.0
+      -1 dBFS:   -3.1   -3.8   -8.3   -3.8   -1.6   -1.1
+  step_40_16: gain low +4.0 / high +2.5 dB, attack 0.04 s (-0.8 dB), release 0.07 s (+1.9 dB)
+  step_30_20: gain low +5.2 / high +3.8 dB, attack 0.00 s (-0.4 dB), release 0.00 s (-0.4 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.2 +0.1 -0.3 -0.1 +0.1
+  Bed ducking while speech is present: -2.3 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.00, corr_-1.0→-1.00
+  Low tones: 35Hz +1.7dB H2 -102, 50Hz +1.2dB H2 -113, 70Hz +0.1dB H2 -113, 100Hz +0.3dB H2 -113, 150Hz +0.5dB H2 -106, 220Hz +2.6dB H2 -111
+
+=== music_off (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    1.4    2.7    2.4    1.4    3.3    1.2
+     -50 dBFS:    1.5    2.7    2.5    1.5    3.3    1.3
+     -40 dBFS:    1.5    2.8    2.5    1.6    3.4    1.4
+     -30 dBFS:    1.6    2.8    2.5    1.6    3.4    1.4
+     -24 dBFS:    1.6    2.8    2.5    1.6    3.4    1.4
+     -18 dBFS:    1.6    2.8    2.4    1.5    3.4    1.4
+     -12 dBFS:    1.5    2.4    0.9    0.9    3.3    1.4
+      -6 dBFS:    0.7    0.8   -3.7   -1.1    1.9    1.4
+      -3 dBFS:   -1.5   -1.7   -6.3   -2.6    0.7    1.4
+      -1 dBFS:   -3.2   -3.4   -7.9   -4.4   -0.3    0.9
+  step_40_16: gain low +1.9 / high +1.9 dB, attack 0.00 s (+0.1 dB), release 0.00 s (+0.1 dB)
+  step_30_20: gain low +2.0 / high +2.0 dB, attack 0.00 s (-0.0 dB), release 0.00 s (-0.2 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.0 -0.4 -0.1 +0.0 -0.0
+  Bed ducking while speech is present: +0.1 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.00, corr_-1.0→-1.00
+  Low tones: 35Hz +1.5dB H2 -99, 50Hz +1.5dB H2 -105, 70Hz +1.8dB H2 -113, 100Hz +2.3dB H2 -117, 150Hz +2.5dB H2 -97, 220Hz +1.6dB H2 -117
+
+=== music_warm (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:    5.0    5.8    2.9   -0.1   -0.4   -1.2
+     -50 dBFS:    4.9    5.6    3.0   -0.3   -0.4   -1.3
+     -40 dBFS:    5.0    5.2    3.4   -0.1   -0.3   -1.4
+     -30 dBFS:    5.0    4.8    4.3    0.3   -0.1   -1.3
+     -24 dBFS:    4.5    4.5    4.0    0.2   -0.2   -1.3
+     -18 dBFS:    4.3    4.3    3.2    0.0   -0.2   -1.4
+     -12 dBFS:    3.9    3.4    1.3   -0.4   -0.2   -1.4
+      -6 dBFS:    1.4    1.0   -4.0   -2.1   -0.9   -1.4
+      -3 dBFS:   -1.1   -1.9   -6.4   -3.2   -1.7   -1.5
+      -1 dBFS:   -3.0   -3.2   -7.7   -4.4   -2.5   -1.5
+  step_40_16: gain low +5.6 / high +4.0 dB, attack 0.04 s (-1.2 dB), release 0.08 s (+2.5 dB)
+  step_30_20: gain low +6.8 / high +5.3 dB, attack 0.00 s (-0.4 dB), release 0.05 s (-0.6 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: -0.4 -0.2 -0.3 -0.1 +0.1
+  Bed ducking while speech is present: -2.4 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.49, corr_+0.0→+0.00, corr_-1.0→-1.00
+  Low tones: 35Hz +3.8dB H2 -101, 50Hz +3.3dB H2 -110, 70Hz +2.3dB H2 -114, 100Hz +2.4dB H2 -119, 150Hz +2.6dB H2 -103, 220Hz +3.3dB H2 -114
+
+=== voice (latency 18056 samples)
+  Gain vs sweep level (dB) @ 50/100/300/1k/3k/10k Hz:
+     -60 dBFS:  -10.3   -4.7    0.3    7.0    3.5    2.4
+     -50 dBFS:   -9.9   -4.5    0.4    7.8    3.0    2.4
+     -40 dBFS:   -9.8   -4.5    0.5    7.1    2.2    1.9
+     -30 dBFS:   -9.7   -4.4    0.5    6.2    2.1    1.1
+     -24 dBFS:   -9.7   -4.4    0.8    5.7    2.1    0.7
+     -18 dBFS:   -9.7   -4.4    0.7    5.0    2.1    0.6
+     -12 dBFS:   -9.7   -4.4   -0.4    3.5   -0.9    1.0
+      -6 dBFS:   -9.9   -4.8   -2.9   -1.4   -6.0    2.3
+      -3 dBFS:  -10.2   -5.4   -4.8   -3.9   -8.5    2.0
+      -1 dBFS:  -11.1   -7.1   -6.2   -5.5  -10.5    0.1
+  step_40_16: gain low +0.6 / high +0.8 dB, attack 0.00 s (-0.0 dB), release 0.07 s (-0.7 dB)
+  step_30_20: gain low +0.9 / high +0.8 dB, attack 0.00 s (-0.1 dB), release 0.00 s (+0.0 dB)
+  Dialog (speech − speech-shaped noise) dB @250/500/1k/2k/4k: +0.0 -0.4 +0.5 +2.1 +3.1
+  Bed ducking while speech is present: +1.3 dB (broadband)
+  Output correlation: corr_+1.0→+1.00, corr_+0.5→+0.50, corr_+0.0→+0.01, corr_-1.0→-1.00
+  Low tones: 35Hz -11.7dB H2 -101, 50Hz -9.7dB H2 -120, 70Hz -7.0dB H2 -112, 100Hz -4.5dB H2 -112, 150Hz -3.7dB H2 -109, 220Hz -2.2dB H2 -104

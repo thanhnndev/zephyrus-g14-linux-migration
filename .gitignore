@@ -1,0 +1,14 @@
+# Raw recordings are published as GitHub Release assets, not in git
+*.wav
+*.zip
+
+# Proprietary files: never commit (extract your own with tools/extract-windows-files.ps1)
+*.wmfw
+*.bin
+DEV_*_SUBSYS_*.xml
+linux-migration-backup/
+
+# Local / tooling
+.claude/
+__pycache__/
+.venv/

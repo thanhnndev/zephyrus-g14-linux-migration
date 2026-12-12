@@ -1,0 +1,316 @@
+{
+  "label": "movie_detailed",
+  "fs": 48000,
+  "level_db": -20.0,
+  "segments": [
+    {
+      "type": "sweep",
+      "name": "ref_both",
+      "level_db": -20,
+      "T": 5.0,
+      "start": 48000,
+      "len": 240000
+    },
+    {
+      "type": "sweep",
+      "name": "ref_left",
+      "level_db": -20,
+      "T": 5.0,
+      "start": 360000,
+      "len": 240000
+    },
+    {
+      "type": "sweep",
+      "name": "ref_right",
+      "level_db": -20,
+      "T": 5.0,
+      "start": 672000,
+      "len": 240000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-60",
+      "level_db": -72.69171040432842,
+      "start": 984000,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-60",
+      "level_db": -60,
+      "T": 3.0,
+      "start": 1082400,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-50",
+      "level_db": -62.41614974863932,
+      "start": 1274400,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-50",
+      "level_db": -50,
+      "T": 3.0,
+      "start": 1372800,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-40",
+      "level_db": -53.554388879610215,
+      "start": 1564800,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-40",
+      "level_db": -40,
+      "T": 3.0,
+      "start": 1663200,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-30",
+      "level_db": -42.56918159847857,
+      "start": 1855200,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-30",
+      "level_db": -30,
+      "T": 3.0,
+      "start": 1953600,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-24",
+      "level_db": -36.52832634317568,
+      "start": 2145600,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-24",
+      "level_db": -24,
+      "T": 3.0,
+      "start": 2244000,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-18",
+      "level_db": -31.685774473328145,
+      "start": 2436000,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-18",
+      "level_db": -18,
+      "T": 3.0,
+      "start": 2534400,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-12",
+      "level_db": -24.709327088754527,
+      "start": 2726400,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-12",
+      "level_db": -12,
+      "T": 3.0,
+      "start": 2824800,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-6",
+      "level_db": -18.812161589922358,
+      "start": 3016800,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-6",
+      "level_db": -6,
+      "T": 3.0,
+      "start": 3115200,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-3",
+      "level_db": -16.411632280288764,
+      "start": 3307200,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-3",
+      "level_db": -3,
+      "T": 3.0,
+      "start": 3405600,
+      "len": 144000
+    },
+    {
+      "type": "settle",
+      "name": "settle_-1",
+      "level_db": -14.088912538005822,
+      "start": 3597600,
+      "len": 96000
+    },
+    {
+      "type": "sweep",
+      "name": "lvl_-1",
+      "level_db": -1,
+      "T": 3.0,
+      "start": 3696000,
+      "len": 144000
+    },
+    {
+      "type": "step",
+      "name": "step_40_16",
+      "lo_db": -40,
+      "hi_db": -16,
+      "t_up": 3.0,
+      "t_down": 6.0,
+      "start": 3888000,
+      "len": 528000
+    },
+    {
+      "type": "step",
+      "name": "step_30_20",
+      "lo_db": -30,
+      "hi_db": -20,
+      "t_up": 3.0,
+      "t_down": 6.0,
+      "start": 4488000,
+      "len": 528000
+    },
+    {
+      "type": "speech",
+      "name": "speech_only",
+      "level_db": -20,
+      "start": 5088000,
+      "len": 762712
+    },
+    {
+      "type": "speech",
+      "name": "speech_bed",
+      "level_db": -20,
+      "bed_db": -30,
+      "start": 5898712,
+      "len": 762712
+    },
+    {
+      "type": "speech",
+      "name": "bed_only",
+      "level_db": -30,
+      "start": 6709424,
+      "len": 762712
+    },
+    {
+      "type": "speech",
+      "name": "ssn",
+      "level_db": -23,
+      "start": 7520136,
+      "len": 762712
+    },
+    {
+      "type": "corr",
+      "name": "corr_+1.0",
+      "rho": 1.0,
+      "level_db": -20,
+      "start": 8330848,
+      "len": 192000
+    },
+    {
+      "type": "corr",
+      "name": "corr_+0.5",
+      "rho": 0.5,
+      "level_db": -20,
+      "start": 8570848,
+      "len": 192000
+    },
+    {
+      "type": "corr",
+      "name": "corr_+0.0",
+      "rho": 0.0,
+      "level_db": -20,
+      "start": 8810848,
+      "len": 192000
+    },
+    {
+      "type": "corr",
+      "name": "corr_-1.0",
+      "rho": -1.0,
+      "level_db": -20,
+      "start": 9050848,
+      "len": 192000
+    },
+    {
+      "type": "tone",
+      "name": "tone_35",
+      "freq": 35,
+      "level_db": -12,
+      "start": 9290848,
+      "len": 72000
+    },
+    {
+      "type": "tone",
+      "name": "tone_50",
+      "freq": 50,
+      "level_db": -12,
+      "start": 9410848,
+      "len": 72000
+    },
+    {
+      "type": "tone",
+      "name": "tone_70",
+      "freq": 70,
+      "level_db": -12,
+      "start": 9530848,
+      "len": 72000
+    },
+    {
+      "type": "tone",
+      "name": "tone_100",
+      "freq": 100,
+      "level_db": -12,
+      "start": 9650848,
+      "len": 72000
+    },
+    {
+      "type": "tone",
+      "name": "tone_150",
+      "freq": 150,
+      "level_db": -12,
+      "start": 9770848,
+      "len": 72000
+    },
+    {
+      "type": "tone",
+      "name": "tone_220",
+      "freq": 220,
+      "level_db": -12,
+      "start": 9890848,
+      "len": 72000
+    }
+  ],
+  "f1": 20.0,
+  "f2": 20000.0,
+  "sweep_s": 5.0,
+  "output": "Speakers (Realtek(R) Audio)",
+  "loopback": "Speakers (Realtek(R) Audio) [Loopback]",
+  "time": "2026-12-11T22:18:32"
+}
