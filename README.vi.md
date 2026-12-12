@@ -89,10 +89,13 @@ Khi đang thu, tắt mọi âm thanh khác (thông báo, trình duyệt, nhạc)
 Đây là những phần còn thiếu. Rất hoan nghênh đóng góp, nhất là số đo từ các model ASUS khác. Xem
 [các issue gắn nhãn `help wanted`](../../issues?q=is%3Aissue+label%3A%22help+wanted%22).
 
-- **Volume hệ thống trên 64 %**: 20 % và 64 % giống hệt nhau, 100 % giảm 250–500 Hz khoảng 1.3–1.8 dB (Dynamic). Bắt đầu từ mức nào, và có áp dụng cho các profile khác không?
-- **Ánh xạ thanh EQ Custom** (Custom 1–3): mỗi nấc bao nhiêu dB, tần số trung tâm từng band, có tuyến tính không.
-- **Đầu ra tai nghe** (Dolby Atmos for Headphones).
-- **Đo lại các điểm bất thường**: attack của `movie_off` (1.54 s) và `game_perf` (0.76 s).
+Chủ repo đã chuyển máy sang Linux, nên các mục ghi **cần Windows** chỉ làm được bởi người có G14 còn chạy Windows và Dolby Access
+([các issue `needs-windows`](../../issues?q=is%3Aissue+label%3Aneeds-windows)).
+
+- **Volume hệ thống trên 64 %** (cần Windows, ưu tiên thấp, [#1](../../issues/1)): 20 % và 64 % giống hệt nhau, 100 % giảm 250–500 Hz khoảng 1.3–1.8 dB (Dynamic). Bắt đầu từ mức nào, và có áp dụng cho các profile khác không?
+- **Ánh xạ thanh EQ Custom** (cần Windows, [#2](../../issues/2)): Custom 1–3, mỗi nấc bao nhiêu dB, tần số trung tâm từng band, có tuyến tính không.
+- **Đầu ra tai nghe** (cần Windows, [#3](../../issues/3)): Dolby Atmos for Headphones.
+- **Đo lại các điểm bất thường** (cần Windows, [#4](../../issues/4)): attack của `movie_off` (1.54 s) và `game_perf` (0.76 s).
 - **5.1/7.1**: không đo được, endpoint loa chỉ có 2 kênh.
 - **Dựng lại trên Linux**: preset PipeWire filter-chain, chuyển profile bằng WirePlumber, plugin Noctalia.
 

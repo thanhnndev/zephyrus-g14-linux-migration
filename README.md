@@ -89,10 +89,13 @@ Keep every other sound off while recording (notifications, browser, music): loop
 These are known gaps. Contributions, especially measurements from other ASUS models, are welcome. See the
 [issues labelled `help wanted`](../../issues?q=is%3Aissue+label%3A%22help+wanted%22).
 
-- **System volume above 64 %**: 20 % and 64 % are identical, 100 % cuts 250–500 Hz by ~1.3–1.8 dB (Dynamic). Where does it start, and does it apply to other profiles?
-- **Custom EQ slider mapping** (Custom 1–3): dB per slider step, band centres, linearity.
-- **Headphone output** (Dolby Atmos for Headphones).
-- **Re-check outliers**: attack time of `movie_off` (1.54 s) and `game_perf` (0.76 s).
+The owner has moved this laptop to Linux, so items marked **needs Windows** can only be done by someone whose G14 still runs Windows with Dolby Access
+([`needs-windows` issues](../../issues?q=is%3Aissue+label%3Aneeds-windows)).
+
+- **System volume above 64 %** (needs Windows, low priority, [#1](../../issues/1)): 20 % and 64 % are identical, 100 % cuts 250–500 Hz by ~1.3–1.8 dB (Dynamic). Where does it start, and does it apply to other profiles?
+- **Custom EQ slider mapping** (needs Windows, [#2](../../issues/2)): Custom 1–3, dB per slider step, band centres, linearity.
+- **Headphone output** (needs Windows, [#3](../../issues/3)): Dolby Atmos for Headphones.
+- **Re-check outliers** (needs Windows, [#4](../../issues/4)): attack time of `movie_off` (1.54 s) and `game_perf` (0.76 s).
 - **5.1/7.1**: not measurable, the speaker endpoint is 2-channel.
 - **Linux rebuild**: PipeWire filter-chain presets, WirePlumber profile switching, Noctalia plugin.
 
